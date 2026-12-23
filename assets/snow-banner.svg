@@ -172,10 +172,10 @@
     <path class="armL" d="M693 186 L668 170 M676 175 L670 166" stroke="#78350f" stroke-width="2.6" fill="none" stroke-linecap="round"/>
     <path class="armR" d="M747 186 L772 170 M764 175 L770 166" stroke="#78350f" stroke-width="2.6" fill="none" stroke-linecap="round"/>
     <g class="pop" style="animation-delay:9.3s">
-      <path d="M702 173 q18 8 36 0 l0 7 q-18 8 -36 0z" fill="#db2777"/>
-      <path d="M729 176 l4 16 7 -2 -3 -14z" fill="#be185d"/>
+      <path d="M702 173 q18 8 36 0 l0 7 q-18 8 -36 0z" fill="#38bdf8"/>
+      <path d="M729 176 l4 16 7 -2 -3 -14z" fill="#0284c7"/>
     </g>
-    <g class="hat"><rect x="706" y="122" width="28" height="20" rx="3" fill="#27272a"/><rect x="700" y="139" width="40" height="5" rx="2.5" fill="#18181b"/><rect x="706" y="134" width="28" height="4" fill="#7c3aed"/></g>
+    <g class="hat"><rect x="706" y="122" width="28" height="20" rx="3" fill="#27272a"/><rect x="700" y="139" width="40" height="5" rx="2.5" fill="#18181b"/><rect x="706" y="134" width="28" height="4" fill="#7dd3fc"/></g>
   </g>
 
   <ellipse cx="720" cy="229" rx="42" ry="7" fill="#f4f4f5"/>
