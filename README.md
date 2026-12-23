@@ -1,8 +1,15 @@
 <div align="center">
 
+  <a href="https://gonida1010.github.io/gonida1010/snow/">
+    <img src="./assets/snow-banner.svg" width="100%" alt="Park Yeonggon · AI Engineer" />
+  </a>
+  <sub>배너를 클릭하면 직접 눈을 모아 눈사람을 만들 수 있어요</sub>
+
+  <!-- 겨울 시즌이 끝나면 위 배너 대신 아래 원래 헤더로 되돌리기
   <a href="https://github.com/gonida1010">
     <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:7c3aed,100:db2777&height=220&section=header&text=Park%20Yeonggon%20·%20AI%20Engineer&fontSize=40&fontColor=ffffff&fontAlignY=38&desc=연구를%20제품으로&descSize=18&descAlignY=60&animation=fadeIn" />
   </a>
+  -->
 
   <p>
     <a href="https://pak1010pak.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/Tech%20Blog-000000?style=for-the-badge&logo=Tistory&logoColor=white"/></a>
